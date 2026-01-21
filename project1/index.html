@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jahangirnagar University CSE Survey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1 id="title">CSE Department Survey</h1>
+    <p id="description">Help us improve our Services by Giving Feedback</p>
+
+    <form id="survey-form" action="https://formspree.io/f/mpwzpypo" method="POST">
+      <label id="name-label" for="name">Your Name</label>
+      <input id="name" name="name" type="text" placeholder="Enter your full name" required />
+
+      <label id="email-label" for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="tamjid@juniv.edu" required />
+
+      <label id="number-label" for="number">Age (0-100)</label>
+      <input id="number" name="age" type="number" min="0" max="100" placeholder="Age" />
+
+      <label for="dropdown">Role</label>
+      <select id="dropdown" name="role" required>
+        <option value="">Select your role</option>
+        <option value="student">Student</option>
+        <option value="alumni">Alumni</option>
+        <option value="faculty">Faculty</option>
+      </select>
+
+      <fieldset>
+        <legend>Would you recommend the department?</legend>
+        <label><input type="radio" name="recommend" value="yes" required /> Yes</label>
+        <label><input type="radio" name="recommend" value="maybe" /> Maybe</label>
+        <label><input type="radio" name="recommend" value="no" /> No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What do you like? (choose all that apply)</legend>
+        <label><input  type="checkbox" value="curriculum" /> Curriculum</label>
+        <label><input  type="checkbox" value="faculty" /> Faculty</label>
+        <label><input  type="checkbox" value="labs" /> Labs</label>
+      </fieldset>
+
+      <label for="comments">Your Opinion</label>
+      <textarea name="comments" rows="5" placeholder="Type Your Comment Here"></textarea>
+
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

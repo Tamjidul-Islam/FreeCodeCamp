@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="header">
+    <img id="header-img" src="https://pngdownload.io/wp-content/uploads/2023/12/Apple-Logo-Iconic-Tech-Brand-Symbol-PNG-Transparent-Representation-of-Innovation-and-Design-jpg.webp" alt="Logo" />
+    <nav id="nav-bar">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#products">Products</a>
+      <a class="nav-link" href="#pricing">Pricing</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>Welcome to TechWorld</h1>
+      <p>Your one-stop shop for latest electronics</p>
+      <form id="form" action="https://www.freecodecamp.com/email-submit">
+        <input id="email" name="email" type="email" placeholder="Enter your email" required />
+        <input id="submit" type="submit" value="Get Started" />
+      </form>
+    </section>
+
+    <section id="features" class="content-section">
+      <h2>Features</h2>
+      <ul>
+        <li>Fast Delivery</li>
+        <li>Trusted Brands</li>
+        <li>24/7 Customer Support</li>
+      </ul>
+    </section>
+
+    <section id="products" class="content-section">
+      <h2>Our Products</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPMW7QGT51XvN9dYGt3La51l_CzEpc9CVlnQ&s" alt="Smartphone" />
+          <h3>Smartphone</h3>
+          <p class="desc">High performance and stunning design.</p>
+          <div class="card-footer">
+            <span class="price">$499</span>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Flarge%2FMacBook-Air-M1-13-inch-8256GB-Space-Gray-9682.jpg&w=3840&q=100" alt="Laptop" />
+          <h3>Laptop</h3>
+          <p class="desc">Powerful and portable for your daily tasks.</p>
+          <div class="card-footer">
+            <span class="price">$899</span>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://m.media-amazon.com/images/I/618kmr6+uoL._AC_SL1500_.jpg" alt="Headphones" />
+          <h3>Headphones</h3>
+          <p class="desc">Crystal clear sound and deep bass.</p>
+          <div class="card-footer">
+            <span class="price">$99</span>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkxTRpGyQMpBzopQDm-ROtR-AeynfB2LLA1A&s" alt="Smartwatch" />
+          <h3>Smartwatch</h3>
+          <p class="desc">Stay connected and track your health.</p>
+          <div class="card-footer">
+            <span class="price">$199</span>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="content-section">
+      <h2>How It Works</h2>
+      <iframe
+        id="video"
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="How It Works"
+        allowfullscreen
+      ></iframe>
+    </section>
+
+    <section id="pricing" class="content-section">
+      <h2>Pricing</h2>
+      <div class="flexbox-container">
+        <div class="price-box">
+          <h3>Basic</h3>
+          <p>$9.99/month</p>
+        </div>
+        <div class="price-box">
+          <h3>Standard</h3>
+          <p>$19.99/month</p>
+        </div>
+        <div class="price-box">
+          <h3>Premium</h3>
+          <p>$29.99/month</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
